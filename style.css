@@ -94,13 +94,10 @@ main,
 }
 
 .logo-mark {
-  display: grid;
-  place-items: center;
   width: 38px;
   height: 38px;
-  border-radius: 12px;
-  background: linear-gradient(135deg, var(--accent), var(--accent-2));
-  font-size: 18px;
+  border-radius: 50%;
+  object-fit: cover;
   box-shadow: 0 8px 24px var(--accent-glow);
 }
 
